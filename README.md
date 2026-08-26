@@ -37,3 +37,9 @@ This project is a Java-based desktop application for managing various aspects of
 *   Open the project in a Java IDE (e.g., IntelliJ IDEA, Eclipse).
 *   Add the MySQL Connector/J library to your project
 
+## Contributors
+
+*   Muhammad Abdullah
+*   Syed Muhammad Rehan
+*   Taha Nafis
+*   Yousaf Maaz
